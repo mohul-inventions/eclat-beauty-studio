@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight: #08090D;
+  --color-cobalt: #245BFF;
+  --color-lime: #D5FF00;
+  --color-pure: #F5F5F5;
+  --color-graphite: #17191F;
+
+  --font-display: "Harlow Solid Italic", "Harlow Solid", "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono-label: "Space Grotesk", sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-midnight: #08090D;
+  --accent-cobalt: #245BFF;
+  --accent-lime: #D5FF00;
+  --text-pure: #F5F5F5;
+  --surface-graphite: #17191F;
+}
+
+html {
+  background-color: #08090D;
+  color: #F5F5F5;
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #08090D;
+  color: #F5F5F5;
+  overflow-x: hidden;
+}
+
+.font-harlow {
+  font-family: "Harlow Solid Italic", "Harlow Solid", "Playfair Display", Georgia, serif;
+  font-style: italic;
+  letter-spacing: -0.02em;
+}
+
+.font-label {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #08090D;
+}
+::-webkit-scrollbar-thumb {
+  background: #17191F;
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #245BFF;
+}
+
+/* Editorial outline text */
+.text-stroke-white {
+  -webkit-text-stroke: 1px rgba(245, 245, 245, 0.28);
+  color: transparent;
+}
+
+.text-stroke-cobalt {
+  -webkit-text-stroke: 1.5px rgba(36, 91, 255, 0.55);
+  color: transparent;
+}
+
+/* Subtle film grain overlay */
+.editorial-grain {
+  background-image: radial-gradient(rgba(245, 245, 245, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
