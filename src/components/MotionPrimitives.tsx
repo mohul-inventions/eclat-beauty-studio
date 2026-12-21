@@ -66,6 +66,7 @@ interface SplitTextRevealProps {
   className?: string;
   delay?: number;
   as?: 'h1' | 'h2' | 'h3' | 'p';
+  immediate?: boolean;
 }
 
 export const SplitTextReveal: React.FC<SplitTextRevealProps> = ({
@@ -73,6 +74,7 @@ export const SplitTextReveal: React.FC<SplitTextRevealProps> = ({
   className = '',
   delay = 0,
   as = 'h2',
+  immediate = false,
 }) => {
   const shouldReduceMotion = useReducedMotion();
   const words = text.split(' ');
@@ -85,21 +87,24 @@ export const SplitTextReveal: React.FC<SplitTextRevealProps> = ({
   return (
     <Tag className={className} aria-label={text}>
       {words.map((word, idx) => (
-        <span key={`${word}-${idx}`} className="inline-block overflow-hidden align-bottom mr-[0.26em]">
-          <motion.span
-            className="inline-block"
-            initial={{ y: '110%', opacity: 0, rotate: 2 }}
-            whileInView={{ y: '0%', opacity: 1, rotate: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{
-              duration: 0.75,
-              delay: delay + idx * 0.06,
-              ease: [0.22, 1, 0.36, 1],
-            }}
-          >
-            {word}
-          </motion.span>
-        </span>
+        <motion.span
+          key={`${word}-${idx}`}
+          className="inline-block mr-[0.26em]"
+          initial={{ y: 18, opacity: 0 }}
+          {...(immediate
+            ? { animate: { y: 0, opacity: 1 } }
+            : {
+                whileInView: { y: 0, opacity: 1 },
+                viewport: { once: true, amount: 'some' },
+              })}
+          transition={{
+            duration: 0.65,
+            delay: delay + idx * 0.05,
+            ease: [0.22, 1, 0.36, 1],
+          }}
+        >
+          {word}
+        </motion.span>
       ))}
     </Tag>
   );
@@ -199,7 +204,6 @@ export const ParallaxImage: React.FC<ParallaxImageProps> = ({
       <motion.img
         src={src}
         alt={alt}
-        loading="lazy"
         style={shouldReduceMotion ? undefined : { y, scale: 1.12 }}
         className={`w-full h-full object-cover ${imgClassName}`}
       />
@@ -223,10 +227,10 @@ export const EditorialReveal: React.FC<{
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 36 }}
+      initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.15 }}
-      transition={{ duration: 0.8, delay, ease: [0.22, 1, 0.36, 1] }}
+      viewport={{ once: true, amount: 'some' }}
+      transition={{ duration: 0.7, delay, ease: [0.22, 1, 0.36, 1] }}
       className={className}
     >
       {children}

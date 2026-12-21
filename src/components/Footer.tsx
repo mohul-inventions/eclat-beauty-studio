@@ -15,7 +15,7 @@ export const Footer: React.FC = () => {
           <p className="font-label text-xs uppercase tracking-[0.3em] text-[#D5FF00] mb-4">
             {BRAND_CONFIG.tagline}
           </p>
-          <h2 className="font-harlow text-5xl sm:text-7xl lg:text-[7.5rem] leading-[0.9] text-[#F5F5F5] tracking-tight">
+          <h2 className="font-harlow text-4xl sm:text-6xl lg:text-[5.8rem] leading-[1.18] text-[#F5F5F5] tracking-tight">
             ÉCLAT BEAUTY STUDIO
           </h2>
         </div>
@@ -23,7 +23,7 @@ export const Footer: React.FC = () => {
         {/* Contact, Hours, Socials Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 py-14 border-b border-[#F5F5F5]/10">
           <div>
-            <h3 className="font-label text-[11px] uppercase tracking-[0.24em] text-[#245BFF] mb-4">
+            <h3 className="font-label text-[11px] uppercase tracking-[0.24em] text-[#5B87FF] mb-4">
               Studio Address (Demo)
             </h3>
             <p className="text-sm text-[#F5F5F5]/75 leading-relaxed font-light">
@@ -32,7 +32,7 @@ export const Footer: React.FC = () => {
           </div>
 
           <div>
-            <h3 className="font-label text-[11px] uppercase tracking-[0.24em] text-[#245BFF] mb-4">
+            <h3 className="font-label text-[11px] uppercase tracking-[0.24em] text-[#5B87FF] mb-4">
               Concierge Contact
             </h3>
             <p className="text-sm text-[#F5F5F5]/75 font-light mb-1">
@@ -42,7 +42,7 @@ export const Footer: React.FC = () => {
           </div>
 
           <div>
-            <h3 className="font-label text-[11px] uppercase tracking-[0.24em] text-[#245BFF] mb-4">
+            <h3 className="font-label text-[11px] uppercase tracking-[0.24em] text-[#5B87FF] mb-4">
               Opening Hours
             </h3>
             <ul className="space-y-2 text-sm text-[#F5F5F5]/75 font-light">
@@ -56,7 +56,7 @@ export const Footer: React.FC = () => {
           </div>
 
           <div className="flex flex-col justify-between gap-4">
-            <h3 className="font-label text-[11px] uppercase tracking-[0.24em] text-[#245BFF]">
+            <h3 className="font-label text-[11px] uppercase tracking-[0.24em] text-[#5B87FF]">
               Connect
             </h3>
             <div className="flex flex-wrap gap-3">
@@ -84,9 +84,9 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Legal / Demo Notice */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-label uppercase tracking-[0.2em] text-[#F5F5F5]/40">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-label uppercase tracking-[0.2em] text-[#F5F5F5]/60">
           <span>© 2026 ÉCLAT BEAUTY STUDIO — Demo Luxury Brand Showcase</span>
-          <span className="text-[#245BFF]">Midnight • Cobalt • Acid Lime</span>
+          <span className="text-[#5B87FF]">Midnight • Cobalt • Acid Lime</span>
         </div>
       </div>
     </footer>

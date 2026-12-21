@@ -36,7 +36,7 @@ export const SignatureExperience: React.FC = () => {
 
           <div>
             <EditorialReveal>
-              <span className="font-label text-xs uppercase tracking-[0.28em] text-[#245BFF] block mb-6">
+              <span className="font-label text-xs uppercase tracking-[0.28em] text-[#5B87FF] block mb-6">
                 03 / Signature Experience
               </span>
             </EditorialReveal>

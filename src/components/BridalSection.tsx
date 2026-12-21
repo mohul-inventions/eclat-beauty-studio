@@ -42,7 +42,7 @@ export const BridalSection: React.FC<BridalSectionProps> = ({ onBookBridal }) =>
             <EditorialReveal>
               <div className="flex items-center gap-3 mb-6">
                 <span className="w-8 h-[1.5px] bg-[#D5FF00]" />
-                <span className="font-label text-xs uppercase tracking-[0.28em] text-[#245BFF]">
+                <span className="font-label text-xs uppercase tracking-[0.28em] text-[#5B87FF]">
                   05 / Bridal Couture
                 </span>
               </div>

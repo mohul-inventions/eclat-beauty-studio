@@ -19,7 +19,7 @@ export const HeroSection: React.FC = () => {
           initial={shouldReduceMotion ? false : { scale: 1.08, opacity: 0.7 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }}
-          className="w-full h-full object-cover object-[center_20%] filter contrast-115 brightness-90"
+          className="w-full h-full object-cover object-[center_20%] filter contrast-115 brightness-100"
         />
         {/* Electric Cobalt Blue Studio Rim Light & Editorial Vignette */}
         <div
@@ -80,7 +80,8 @@ export const HeroSection: React.FC = () => {
             as="h1"
             text="BEAUTY WITHOUT LIMITS."
             delay={0.35}
-            className="font-harlow text-[3.4rem] sm:text-[5.2rem] md:text-[6.8rem] lg:text-[8.2rem] leading-[0.92] text-[#F5F5F5] tracking-tight drop-shadow-[0_10px_30px_rgba(36,91,255,0.28)]"
+            immediate
+            className="font-harlow text-[3.4rem] sm:text-[5.2rem] md:text-[6.8rem] lg:text-[8.2rem] leading-[0.98] text-[#F5F5F5] tracking-tight drop-shadow-[0_10px_30px_rgba(36,91,255,0.35)]"
           />
 
           <motion.div
@@ -116,9 +117,9 @@ export const HeroSection: React.FC = () => {
         </div>
 
         {/* Bottom Editorial Scroll Bar */}
-        <div className="mt-14 pt-6 border-t border-[#F5F5F5]/10 flex items-center justify-between text-[11px] font-label uppercase tracking-[0.24em] text-[#F5F5F5]/45">
+        <div className="mt-14 pt-6 border-t border-[#F5F5F5]/15 flex items-center justify-between text-[11px] font-label uppercase tracking-[0.24em] text-[#F5F5F5]/70">
           <span>Éclat Beauty Studio — Editorial Campaign</span>
-          <span className="hidden sm:inline text-[#245BFF]">Scroll to Enter Atelier</span>
+          <span className="hidden sm:inline text-[#5B87FF]">Scroll to Enter Atelier</span>
         </div>
       </div>
     </section>

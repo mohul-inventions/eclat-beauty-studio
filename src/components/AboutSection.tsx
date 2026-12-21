@@ -85,7 +85,6 @@ export const AboutSection: React.FC = () => {
               <img
                 src="/images/makeup-eye.jpg"
                 alt="Luminous editorial eye and brow artistry"
-                loading="lazy"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 contrast-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#08090D]/80 via-transparent to-transparent" />

@@ -18,7 +18,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
             <EditorialReveal>
               <div className="flex items-center gap-3 mb-5">
                 <span className="w-8 h-[1.5px] bg-[#D5FF00]" />
-                <span className="font-label text-xs uppercase tracking-[0.28em] text-[#245BFF]">
+                <span className="font-label text-xs uppercase tracking-[0.28em] text-[#5B87FF]">
                   02 / Curated Menu
                 </span>
               </div>
@@ -44,10 +44,10 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
             return (
               <motion.article
                 key={service.id}
-                initial={{ opacity: 0, y: 32 }}
+                initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.15 }}
-                transition={{ duration: 0.65, delay: (idx % 3) * 0.08 }}
+                viewport={{ once: true, amount: 'some' }}
+                transition={{ duration: 0.6, delay: (idx % 3) * 0.06 }}
                 className={`group relative flex flex-col bg-[#17191F]/50 border border-[#F5F5F5]/10 hover:border-[#245BFF] transition-colors duration-500 ${
                   isFeature ? 'lg:col-span-2' : ''
                 }`}
@@ -61,13 +61,13 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
                   <img
                     src={service.image}
                     alt={service.title}
-                    loading="lazy"
                     className={`w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105 ${
                       service.imageTreatment || ''
                     }`}
                   />
-                  {/* Cobalt Hover Light Overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#08090D] via-[#08090D]/20 to-transparent opacity-85" />
+                  {/* Top & Bottom Editorial Scrims for Crisp Readability */}
+                  <div className="absolute inset-0 bg-gradient-to-b from-[#08090D]/80 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#08090D] via-[#08090D]/25 to-transparent opacity-90" />
                   <div className="absolute inset-0 bg-[#245BFF]/0 group-hover:bg-[#245BFF]/20 transition-colors duration-500 mix-blend-screen" />
 
                   {/* Top Index & Category */}
@@ -80,7 +80,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
 
                   {/* Starting Price Badge */}
                   <div className="absolute bottom-5 left-5">
-                    <span className="font-label text-[10px] uppercase tracking-[0.2em] text-[#F5F5F5]/55 block">
+                    <span className="font-label text-[10px] uppercase tracking-[0.2em] text-[#F5F5F5]/80 block">
                       Starting From
                     </span>
                     <span className="font-label text-xl font-bold text-[#F5F5F5] tracking-tight">
@@ -97,13 +97,13 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
                         {service.title}
                       </h3>
                     </div>
-                    <p className="text-sm text-[#F5F5F5]/65 leading-relaxed font-light mb-6">
+                    <p className="text-sm text-[#F5F5F5]/75 leading-relaxed font-light mb-6">
                       {service.description}
                     </p>
                   </div>
 
                   <div className="pt-4 border-t border-[#F5F5F5]/10 flex items-center justify-between">
-                    <span className="font-label text-[11px] uppercase tracking-[0.2em] text-[#F5F5F5]/45">
+                    <span className="font-label text-[11px] uppercase tracking-[0.2em] text-[#F5F5F5]/65">
                       {service.duration}
                     </span>
                     <button
